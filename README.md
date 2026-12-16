@@ -8,7 +8,7 @@ The application allows users to explore college information and submit enquiries
 
 The supplied project templates identify the sample institution as **P.A.S International College of Science and Technology**.
 
-## Features found in the source code
+## Features 
 
 - User registration and login.
 - Separate admin and user login paths.
